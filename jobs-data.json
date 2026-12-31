@@ -1,5 +1,176 @@
 [
   {
+    "id": "pool-003-2026-12-31",
+    "title": "Commissioning Engineer – Oil & Gas",
+    "company": "Wood Group (John Wood Group)",
+    "logoLetters": "WG",
+    "location": "Abu Dhabi, UAE",
+    "category": "Engineering",
+    "jobType": "Full-time",
+    "experience": "Senior Level",
+    "salary": "AED 22,000 - 28,000",
+    "featured": true,
+    "description": "Wood Group is seeking a Commissioning Engineer to lead pre-commissioning and commissioning activities for upstream and midstream oil & gas facilities in Abu Dhabi.",
+    "responsibilities": [
+      "Develop commissioning plans, procedures, and punch-list management systems.",
+      "Lead and execute mechanical completion, pre-commissioning, and commissioning activities.",
+      "Oversee completions management and systems handover to operations.",
+      "Coordinate with discipline leads (mechanical, instrument, electrical) during commissioning.",
+      "Participate in start-up and performance testing of process equipment."
+    ],
+    "requirements": [
+      "Bachelor's degree in Mechanical, Chemical, or Process Engineering.",
+      "Minimum 8 years of commissioning experience in oil & gas or petrochemical projects.",
+      "Proficiency in Completions Management Software (ICAPS, Conject, or equivalent).",
+      "Experience with ADNOC or international IOC project standards.",
+      "BOSIET offshore survival certificate preferred."
+    ],
+    "applyEmail": "recruitment@woodplc.com",
+    "dateAdded": "2026-12-31",
+    "postedDate": "Today"
+  },
+  {
+    "id": "pool-002-2026-12-31",
+    "title": "Electrical Engineer – Power Distribution",
+    "company": "Saudi Electricity Company (SEC)",
+    "logoLetters": "SE",
+    "location": "Riyadh, Saudi Arabia",
+    "category": "Engineering",
+    "jobType": "Full-time",
+    "experience": "Mid Level",
+    "salary": "SAR 16,000 - 21,000",
+    "featured": false,
+    "description": "Saudi Electricity Company (SEC) is hiring Electrical Engineers to design and oversee medium and high voltage power distribution networks across the Kingdom.",
+    "responsibilities": [
+      "Design HV/MV power distribution systems (33kV, 132kV, 380kV).",
+      "Review and approve single-line diagrams, protection schemes, and cable routing designs.",
+      "Oversee construction and commissioning of substations and distribution lines.",
+      "Perform load flow, short-circuit, and protection coordination studies.",
+      "Manage interfaces with EPC contractors and equipment vendors."
+    ],
+    "requirements": [
+      "Bachelor's degree in Electrical Power Engineering.",
+      "4+ years in HV/MV power system design or operation.",
+      "Proficiency in ETAP, DIgSILENT PowerFactory, or PSS/E software.",
+      "Knowledge of IEC standards for switchgear, transformers, and protection.",
+      "Saudi Council of Engineers (SCE) registration required."
+    ],
+    "applyEmail": "careers@se.com.sa",
+    "dateAdded": "2026-12-31",
+    "postedDate": "Today"
+  },
+  {
+    "id": "pool-001-2026-12-31",
+    "title": "Quantity Surveyor",
+    "company": "Parsons Corporation",
+    "logoLetters": "PC",
+    "location": "Riyadh, Saudi Arabia",
+    "category": "Engineering",
+    "jobType": "Full-time",
+    "experience": "Mid Level",
+    "salary": "SAR 18,000 - 24,000",
+    "featured": true,
+    "description": "Parsons Corporation is recruiting a Quantity Surveyor to support major infrastructure projects in Riyadh under the Vision 2030 programme. You will prepare cost estimates, manage subcontractor payments, and ensure value engineering.",
+    "responsibilities": [
+      "Prepare Bills of Quantities (BOQ), cost plans, and tender documentation.",
+      "Manage subcontractor measurement, valuation, and payment certification.",
+      "Assess and negotiate variation orders and change requests.",
+      "Perform cost monitoring, forecasting, and final account preparation.",
+      "Liaise with project managers, designers, and client quantity surveyors."
+    ],
+    "requirements": [
+      "Bachelor's degree in Quantity Surveying, Civil Engineering, or Construction Management.",
+      "Minimum 5 years of QS experience on infrastructure or building projects.",
+      "Membership of RICS or CIQS is preferred.",
+      "Proficiency in CostX, Candy, or HCSS cost management software.",
+      "Experience on Saudi Vision 2030 projects is a significant advantage."
+    ],
+    "applyEmail": "careers@parsons.com",
+    "dateAdded": "2026-12-31",
+    "postedDate": "Today"
+  },
+  {
+    "id": "swan-916d4904",
+    "title": "Head Of Property Management",
+    "company": "Swan Global",
+    "logoLetters": "SG",
+    "location": "Doha, Qatar",
+    "category": "Engineering",
+    "jobType": "Full-time",
+    "experience": "Senior Level",
+    "salary": "QAR 8,000 - 15,000",
+    "featured": true,
+    "applyUrl": "https://swanglobal.careers-page.com/jobs/916d4904-db31-41da-b93d-46fa2c348cfe/apply",
+    "applyEmail": "careers@swan.qa",
+    "description": "Swan Global is seeking a qualified Head Of Property Management to join client operations in Doha, Qatar. Apply directly via Swan Global Careers Portal.",
+    "responsibilities": [
+      "Execute duties as Head Of Property Management in accordance with industry standards.",
+      "Collaborate with site supervisors and management in Doha, Qatar.",
+      "Maintain strict compliance with safety, quality control, and reporting."
+    ],
+    "requirements": [
+      "Relevant technical qualification or degree for Head Of Property Management.",
+      "Proven hands-on experience in Doha, Qatar or GCC region.",
+      "Strong communication and teamwork capabilities."
+    ],
+    "dateAdded": "2026-12-31",
+    "postedDate": "Today"
+  },
+  {
+    "id": "swan-b0743f99",
+    "title": "IT Asset Management Specialist",
+    "company": "Swan Global",
+    "logoLetters": "SG",
+    "location": "Doha, Qatar",
+    "category": "IT & Tech",
+    "jobType": "Full-time",
+    "experience": "Mid Level",
+    "salary": "QAR 8,000 - 15,000",
+    "featured": true,
+    "applyUrl": "https://swanglobal.careers-page.com/jobs/b0743f99-85aa-4edd-a118-e7d65987d3d9/apply",
+    "applyEmail": "careers@swan.qa",
+    "description": "Swan Global is seeking a qualified IT Asset Management Specialist to join client operations in Doha, Qatar. Apply directly via Swan Global Careers Portal.",
+    "responsibilities": [
+      "Execute duties as IT Asset Management Specialist in accordance with industry standards.",
+      "Collaborate with site supervisors and management in Doha, Qatar.",
+      "Maintain strict compliance with safety, quality control, and reporting."
+    ],
+    "requirements": [
+      "Relevant technical qualification or degree for IT Asset Management Specialist.",
+      "Proven hands-on experience in Doha, Qatar or GCC region.",
+      "Strong communication and teamwork capabilities."
+    ],
+    "dateAdded": "2026-12-31",
+    "postedDate": "Today"
+  },
+  {
+    "id": "swan-bcf158fb",
+    "title": "ETP Plant Operator",
+    "company": "Swan Global",
+    "logoLetters": "SG",
+    "location": "Doha, Qatar",
+    "category": "Engineering",
+    "jobType": "Full-time",
+    "experience": "Entry / Mid Level",
+    "salary": "QAR 8,000 - 15,000",
+    "featured": true,
+    "applyUrl": "https://swanglobal.careers-page.com/jobs/bcf158fb-ef94-4648-ac19-1a7a244e7b28/apply",
+    "applyEmail": "careers@swan.qa",
+    "description": "Swan Global is seeking a qualified ETP Plant Operator to join client operations in Doha, Qatar. Apply directly via Swan Global Careers Portal.",
+    "responsibilities": [
+      "Execute duties as ETP Plant Operator in accordance with industry standards.",
+      "Collaborate with site supervisors and management in Doha, Qatar.",
+      "Maintain strict compliance with safety, quality control, and reporting."
+    ],
+    "requirements": [
+      "Relevant technical qualification or degree for ETP Plant Operator.",
+      "Proven hands-on experience in Doha, Qatar or GCC region.",
+      "Strong communication and teamwork capabilities."
+    ],
+    "dateAdded": "2026-12-31",
+    "postedDate": "Today"
+  },
+  {
     "id": "pool-002-2026-12-30",
     "title": "Electrical Engineer – Power Distribution",
     "company": "Saudi Electricity Company (SEC)",
@@ -27,7 +198,7 @@
     ],
     "applyEmail": "careers@se.com.sa",
     "dateAdded": "2026-12-30",
-    "postedDate": "Today"
+    "postedDate": "1 day ago"
   },
   {
     "id": "pool-001-2026-12-30",
@@ -57,7 +228,7 @@
     ],
     "applyEmail": "careers@parsons.com",
     "dateAdded": "2026-12-30",
-    "postedDate": "Today"
+    "postedDate": "1 day ago"
   },
   {
     "id": "swan-c40c7171",
@@ -84,7 +255,7 @@
       "Strong communication and teamwork capabilities."
     ],
     "dateAdded": "2026-12-30",
-    "postedDate": "Today"
+    "postedDate": "1 day ago"
   },
   {
     "id": "swan-3614f468",
@@ -111,7 +282,7 @@
       "Strong communication and teamwork capabilities."
     ],
     "dateAdded": "2026-12-30",
-    "postedDate": "Today"
+    "postedDate": "1 day ago"
   },
   {
     "id": "swan-8b078ad6",
@@ -138,7 +309,7 @@
       "Strong communication and teamwork capabilities."
     ],
     "dateAdded": "2026-12-29",
-    "postedDate": "1 day ago"
+    "postedDate": "2 days ago"
   },
   {
     "id": "swan-3982e101",
@@ -165,7 +336,7 @@
       "Strong communication and teamwork capabilities."
     ],
     "dateAdded": "2026-12-29",
-    "postedDate": "1 day ago"
+    "postedDate": "2 days ago"
   },
   {
     "id": "swan-84e12431",
@@ -192,7 +363,7 @@
       "Strong communication and teamwork capabilities."
     ],
     "dateAdded": "2026-12-29",
-    "postedDate": "1 day ago"
+    "postedDate": "2 days ago"
   },
   {
     "id": "swan-fe45ab4d",
@@ -219,7 +390,7 @@
       "Strong communication and teamwork capabilities."
     ],
     "dateAdded": "2026-12-28",
-    "postedDate": "2 days ago"
+    "postedDate": "3 days ago"
   },
   {
     "id": "swan-fe4b1f04",
@@ -246,7 +417,7 @@
       "Strong communication and teamwork capabilities."
     ],
     "dateAdded": "2026-12-28",
-    "postedDate": "2 days ago"
+    "postedDate": "3 days ago"
   },
   {
     "id": "swan-1c0489f9",
@@ -273,7 +444,7 @@
       "Strong communication and teamwork capabilities."
     ],
     "dateAdded": "2026-12-28",
-    "postedDate": "2 days ago"
+    "postedDate": "3 days ago"
   },
   {
     "id": "swan-5417bd83",
@@ -300,7 +471,7 @@
       "Strong communication and teamwork capabilities."
     ],
     "dateAdded": "2026-12-28",
-    "postedDate": "2 days ago"
+    "postedDate": "3 days ago"
   },
   {
     "id": "swan-0b0ef5a9",
@@ -327,7 +498,7 @@
       "Strong communication and teamwork capabilities."
     ],
     "dateAdded": "2026-12-28",
-    "postedDate": "2 days ago"
+    "postedDate": "3 days ago"
   },
   {
     "id": "swan-08c977a7",
@@ -354,7 +525,7 @@
       "Strong communication and teamwork capabilities."
     ],
     "dateAdded": "2026-12-28",
-    "postedDate": "2 days ago"
+    "postedDate": "3 days ago"
   },
   {
     "id": "swan-5801ac52",
@@ -381,7 +552,7 @@
       "Strong communication and teamwork capabilities."
     ],
     "dateAdded": "2026-12-27",
-    "postedDate": "3 days ago"
+    "postedDate": "4 days ago"
   },
   {
     "id": "swan-5588e58e",
@@ -408,7 +579,7 @@
       "Strong communication and teamwork capabilities."
     ],
     "dateAdded": "2026-12-27",
-    "postedDate": "3 days ago"
+    "postedDate": "4 days ago"
   },
   {
     "id": "swan-0f7b190a",
@@ -435,7 +606,7 @@
       "Strong communication and teamwork capabilities."
     ],
     "dateAdded": "2026-12-27",
-    "postedDate": "3 days ago"
+    "postedDate": "4 days ago"
   },
   {
     "id": "swan-7b8dfca4",
@@ -462,7 +633,7 @@
       "Strong communication and teamwork capabilities."
     ],
     "dateAdded": "2026-12-26",
-    "postedDate": "4 days ago"
+    "postedDate": "5 days ago"
   },
   {
     "id": "swan-54a0fda3",
@@ -489,7 +660,7 @@
       "Strong communication and teamwork capabilities."
     ],
     "dateAdded": "2026-12-26",
-    "postedDate": "4 days ago"
+    "postedDate": "5 days ago"
   },
   {
     "id": "swan-ce0189bb",
@@ -516,7 +687,7 @@
       "Strong communication and teamwork capabilities."
     ],
     "dateAdded": "2026-12-26",
-    "postedDate": "4 days ago"
+    "postedDate": "5 days ago"
   },
   {
     "id": "swan-9d1de1ca",
@@ -543,7 +714,7 @@
       "Strong communication and teamwork capabilities."
     ],
     "dateAdded": "2026-12-26",
-    "postedDate": "4 days ago"
+    "postedDate": "5 days ago"
   },
   {
     "id": "swan-4f168921",
@@ -570,7 +741,7 @@
       "Strong communication and teamwork capabilities."
     ],
     "dateAdded": "2026-12-26",
-    "postedDate": "4 days ago"
+    "postedDate": "5 days ago"
   },
   {
     "id": "swan-7f0764f9",
@@ -597,7 +768,7 @@
       "Strong communication and teamwork capabilities."
     ],
     "dateAdded": "2026-12-26",
-    "postedDate": "4 days ago"
+    "postedDate": "5 days ago"
   },
   {
     "id": "swan-1bc4d28e",
@@ -624,7 +795,7 @@
       "Strong communication and teamwork capabilities."
     ],
     "dateAdded": "2026-12-25",
-    "postedDate": "5 days ago"
+    "postedDate": "6 days ago"
   },
   {
     "id": "swan-ad2c5e1d",
@@ -651,7 +822,7 @@
       "Strong communication and teamwork capabilities."
     ],
     "dateAdded": "2026-12-25",
-    "postedDate": "5 days ago"
+    "postedDate": "6 days ago"
   },
   {
     "id": "swan-a6f86a73",
@@ -678,7 +849,7 @@
       "Strong communication and teamwork capabilities."
     ],
     "dateAdded": "2026-12-25",
-    "postedDate": "5 days ago"
+    "postedDate": "6 days ago"
   },
   {
     "id": "swan-ea2d97eb",
@@ -705,7 +876,7 @@
       "Strong communication and teamwork capabilities."
     ],
     "dateAdded": "2026-12-25",
-    "postedDate": "5 days ago"
+    "postedDate": "6 days ago"
   },
   {
     "id": "swan-90cac48d",
@@ -732,7 +903,7 @@
       "Strong communication and teamwork capabilities."
     ],
     "dateAdded": "2026-12-25",
-    "postedDate": "5 days ago"
+    "postedDate": "6 days ago"
   },
   {
     "id": "swan-77515356",
@@ -759,7 +930,7 @@
       "Strong communication and teamwork capabilities."
     ],
     "dateAdded": "2026-12-24",
-    "postedDate": "6 days ago"
+    "postedDate": "1 week ago"
   },
   {
     "id": "swan-4b9aef8d",
@@ -786,7 +957,7 @@
       "Strong communication and teamwork capabilities."
     ],
     "dateAdded": "2026-12-24",
-    "postedDate": "6 days ago"
+    "postedDate": "1 week ago"
   },
   {
     "id": "swan-d6c7dddc",
@@ -813,7 +984,7 @@
       "Strong communication and teamwork capabilities."
     ],
     "dateAdded": "2026-12-24",
-    "postedDate": "6 days ago"
+    "postedDate": "1 week ago"
   },
   {
     "id": "swan-6170ed17",
@@ -921,114 +1092,6 @@
       "Strong communication and teamwork capabilities."
     ],
     "dateAdded": "2026-12-23",
-    "postedDate": "1 week ago"
-  },
-  {
-    "id": "swan-3860b7f1",
-    "title": "IT Recruitment Specialist",
-    "company": "Swan Global",
-    "logoLetters": "SG",
-    "location": "Doha, Qatar",
-    "category": "IT & Tech",
-    "jobType": "Full-time",
-    "experience": "Mid Level",
-    "salary": "QAR 8,000 - 15,000",
-    "featured": true,
-    "applyUrl": "https://swanglobal.careers-page.com/jobs/3860b7f1-494e-4b1b-8d9c-ea8437e0a36f/apply",
-    "applyEmail": "careers@swan.qa",
-    "description": "Swan Global is seeking a qualified IT Recruitment Specialist to join client operations in Doha, Qatar. Apply directly via Swan Global Careers Portal.",
-    "responsibilities": [
-      "Execute duties as IT Recruitment Specialist in accordance with industry standards.",
-      "Collaborate with site supervisors and management in Doha, Qatar.",
-      "Maintain strict compliance with safety, quality control, and reporting."
-    ],
-    "requirements": [
-      "Relevant technical qualification or degree for IT Recruitment Specialist.",
-      "Proven hands-on experience in Doha, Qatar or GCC region.",
-      "Strong communication and teamwork capabilities."
-    ],
-    "dateAdded": "2026-12-22",
-    "postedDate": "1 week ago"
-  },
-  {
-    "id": "swan-934b27b9",
-    "title": "QC Inspector (Civil)",
-    "company": "Swan Global",
-    "logoLetters": "SG",
-    "location": "Doha, Qatar",
-    "category": "Engineering",
-    "jobType": "Full-time",
-    "experience": "Mid Level",
-    "salary": "QAR 8,000 - 15,000",
-    "featured": true,
-    "applyUrl": "https://swanglobal.careers-page.com/jobs/934b27b9-4808-4475-bacf-c6ce3a685207/apply",
-    "applyEmail": "careers@swan.qa",
-    "description": "Swan Global is seeking a qualified QC Inspector (Civil) to join client operations in Doha, Qatar. Apply directly via Swan Global Careers Portal.",
-    "responsibilities": [
-      "Execute duties as QC Inspector (Civil) in accordance with industry standards.",
-      "Collaborate with site supervisors and management in Doha, Qatar.",
-      "Maintain strict compliance with safety, quality control, and reporting."
-    ],
-    "requirements": [
-      "Relevant technical qualification or degree for QC Inspector (Civil).",
-      "Proven hands-on experience in Doha, Qatar or GCC region.",
-      "Strong communication and teamwork capabilities."
-    ],
-    "dateAdded": "2026-12-22",
-    "postedDate": "1 week ago"
-  },
-  {
-    "id": "swan-0e3ccd48",
-    "title": "Cost Control Engineer",
-    "company": "Swan Global",
-    "logoLetters": "SG",
-    "location": "Doha, Qatar",
-    "category": "Engineering",
-    "jobType": "Full-time",
-    "experience": "Entry / Mid Level",
-    "salary": "QAR 8,000 - 15,000",
-    "featured": true,
-    "applyUrl": "https://swanglobal.careers-page.com/jobs/0e3ccd48-6ea6-4901-a146-a98ba6996821/apply",
-    "applyEmail": "careers@swan.qa",
-    "description": "Swan Global is seeking a qualified Cost Control Engineer to join client operations in Doha, Qatar. Apply directly via Swan Global Careers Portal.",
-    "responsibilities": [
-      "Execute duties as Cost Control Engineer in accordance with industry standards.",
-      "Collaborate with site supervisors and management in Doha, Qatar.",
-      "Maintain strict compliance with safety, quality control, and reporting."
-    ],
-    "requirements": [
-      "Relevant technical qualification or degree for Cost Control Engineer.",
-      "Proven hands-on experience in Doha, Qatar or GCC region.",
-      "Strong communication and teamwork capabilities."
-    ],
-    "dateAdded": "2026-12-22",
-    "postedDate": "1 week ago"
-  },
-  {
-    "id": "swan-717dd88a",
-    "title": "Mechanical Draftsman",
-    "company": "Swan Global",
-    "logoLetters": "SG",
-    "location": "Lusail, Qatar",
-    "category": "Engineering",
-    "jobType": "Full-time",
-    "experience": "Entry / Mid Level",
-    "salary": "QAR 8,000 - 15,000",
-    "featured": true,
-    "applyUrl": "https://swanglobal.careers-page.com/jobs/717dd88a-59ea-428b-b5d7-56c5daf4bbda/apply",
-    "applyEmail": "careers@swan.qa",
-    "description": "Swan Global is seeking a qualified Mechanical Draftsman to join client operations in Lusail, Qatar. Apply directly via Swan Global Careers Portal.",
-    "responsibilities": [
-      "Execute duties as Mechanical Draftsman in accordance with industry standards.",
-      "Collaborate with site supervisors and management in Lusail, Qatar.",
-      "Maintain strict compliance with safety, quality control, and reporting."
-    ],
-    "requirements": [
-      "Relevant technical qualification or degree for Mechanical Draftsman.",
-      "Proven hands-on experience in Lusail, Qatar or GCC region.",
-      "Strong communication and teamwork capabilities."
-    ],
-    "dateAdded": "2026-12-22",
     "postedDate": "1 week ago"
   }
 ]

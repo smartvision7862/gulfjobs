@@ -2,7 +2,79 @@
 <source>
   <publisher>GullfJob Portal</publisher>
   <publisherurl>https://smartvision7862.github.io/gulfjobs/</publisherurl>
-  <lastBuildDate>Wed, 30 Dec 2026 13:55:58 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 31 Dec 2026 14:10:29 GMT</lastBuildDate>
+  <job>
+    <title><![CDATA[Commissioning Engineer – Oil & Gas]]></title>
+    <date><![CDATA[Thu, 31 Dec 2026 00:00:00 GMT]]></date>
+    <referencenumber><![CDATA[pool-003-2026-12-31]]></referencenumber>
+    <url><![CDATA[https://smartvision7862.github.io/gulfjobs/#job-pool-003-2026-12-31]]></url>
+    <company><![CDATA[Wood Group (John Wood Group)]]></company>
+    <city><![CDATA[Abu Dhabi]]></city>
+    <country><![CDATA[AE]]></country>
+    <description><![CDATA[Wood Group is seeking a Commissioning Engineer to lead pre-commissioning and commissioning activities for upstream and midstream oil & gas facilities in Abu Dhabi.]]></description>
+    <salary><![CDATA[AED 22,000 - 28,000]]></salary>
+    <category><![CDATA[Engineering]]></category>
+  </job>
+  <job>
+    <title><![CDATA[Electrical Engineer – Power Distribution]]></title>
+    <date><![CDATA[Thu, 31 Dec 2026 00:00:00 GMT]]></date>
+    <referencenumber><![CDATA[pool-002-2026-12-31]]></referencenumber>
+    <url><![CDATA[https://smartvision7862.github.io/gulfjobs/#job-pool-002-2026-12-31]]></url>
+    <company><![CDATA[Saudi Electricity Company (SEC)]]></company>
+    <city><![CDATA[Riyadh]]></city>
+    <country><![CDATA[SA]]></country>
+    <description><![CDATA[Saudi Electricity Company (SEC) is hiring Electrical Engineers to design and oversee medium and high voltage power distribution networks across the Kingdom.]]></description>
+    <salary><![CDATA[SAR 16,000 - 21,000]]></salary>
+    <category><![CDATA[Engineering]]></category>
+  </job>
+  <job>
+    <title><![CDATA[Quantity Surveyor]]></title>
+    <date><![CDATA[Thu, 31 Dec 2026 00:00:00 GMT]]></date>
+    <referencenumber><![CDATA[pool-001-2026-12-31]]></referencenumber>
+    <url><![CDATA[https://smartvision7862.github.io/gulfjobs/#job-pool-001-2026-12-31]]></url>
+    <company><![CDATA[Parsons Corporation]]></company>
+    <city><![CDATA[Riyadh]]></city>
+    <country><![CDATA[SA]]></country>
+    <description><![CDATA[Parsons Corporation is recruiting a Quantity Surveyor to support major infrastructure projects in Riyadh under the Vision 2030 programme. You will prepare cost estimates, manage subcontractor payments, and ensure value engineering.]]></description>
+    <salary><![CDATA[SAR 18,000 - 24,000]]></salary>
+    <category><![CDATA[Engineering]]></category>
+  </job>
+  <job>
+    <title><![CDATA[Head Of Property Management]]></title>
+    <date><![CDATA[Thu, 31 Dec 2026 00:00:00 GMT]]></date>
+    <referencenumber><![CDATA[swan-916d4904]]></referencenumber>
+    <url><![CDATA[https://swanglobal.careers-page.com/jobs/916d4904-db31-41da-b93d-46fa2c348cfe/apply]]></url>
+    <company><![CDATA[Swan Global]]></company>
+    <city><![CDATA[Doha]]></city>
+    <country><![CDATA[QA]]></country>
+    <description><![CDATA[Swan Global is seeking a qualified Head Of Property Management to join client operations in Doha, Qatar. Apply directly via Swan Global Careers Portal.]]></description>
+    <salary><![CDATA[QAR 8,000 - 15,000]]></salary>
+    <category><![CDATA[Engineering]]></category>
+  </job>
+  <job>
+    <title><![CDATA[IT Asset Management Specialist]]></title>
+    <date><![CDATA[Thu, 31 Dec 2026 00:00:00 GMT]]></date>
+    <referencenumber><![CDATA[swan-b0743f99]]></referencenumber>
+    <url><![CDATA[https://swanglobal.careers-page.com/jobs/b0743f99-85aa-4edd-a118-e7d65987d3d9/apply]]></url>
+    <company><![CDATA[Swan Global]]></company>
+    <city><![CDATA[Doha]]></city>
+    <country><![CDATA[QA]]></country>
+    <description><![CDATA[Swan Global is seeking a qualified IT Asset Management Specialist to join client operations in Doha, Qatar. Apply directly via Swan Global Careers Portal.]]></description>
+    <salary><![CDATA[QAR 8,000 - 15,000]]></salary>
+    <category><![CDATA[IT & Tech]]></category>
+  </job>
+  <job>
+    <title><![CDATA[ETP Plant Operator]]></title>
+    <date><![CDATA[Thu, 31 Dec 2026 00:00:00 GMT]]></date>
+    <referencenumber><![CDATA[swan-bcf158fb]]></referencenumber>
+    <url><![CDATA[https://swanglobal.careers-page.com/jobs/bcf158fb-ef94-4648-ac19-1a7a244e7b28/apply]]></url>
+    <company><![CDATA[Swan Global]]></company>
+    <city><![CDATA[Doha]]></city>
+    <country><![CDATA[QA]]></country>
+    <description><![CDATA[Swan Global is seeking a qualified ETP Plant Operator to join client operations in Doha, Qatar. Apply directly via Swan Global Careers Portal.]]></description>
+    <salary><![CDATA[QAR 8,000 - 15,000]]></salary>
+    <category><![CDATA[Engineering]]></category>
+  </job>
   <job>
     <title><![CDATA[Electrical Engineer – Power Distribution]]></title>
     <date><![CDATA[Wed, 30 Dec 2026 00:00:00 GMT]]></date>
@@ -408,54 +480,6 @@
     <city><![CDATA[Doha]]></city>
     <country><![CDATA[QA]]></country>
     <description><![CDATA[Swan Global is seeking a qualified Supervisor – Medical Beds & Hospital Furniture to join client operations in Doha, Qatar. Apply directly via Swan Global Careers Portal.]]></description>
-    <salary><![CDATA[QAR 8,000 - 15,000]]></salary>
-    <category><![CDATA[Engineering]]></category>
-  </job>
-  <job>
-    <title><![CDATA[IT Recruitment Specialist]]></title>
-    <date><![CDATA[Tue, 22 Dec 2026 00:00:00 GMT]]></date>
-    <referencenumber><![CDATA[swan-3860b7f1]]></referencenumber>
-    <url><![CDATA[https://swanglobal.careers-page.com/jobs/3860b7f1-494e-4b1b-8d9c-ea8437e0a36f/apply]]></url>
-    <company><![CDATA[Swan Global]]></company>
-    <city><![CDATA[Doha]]></city>
-    <country><![CDATA[QA]]></country>
-    <description><![CDATA[Swan Global is seeking a qualified IT Recruitment Specialist to join client operations in Doha, Qatar. Apply directly via Swan Global Careers Portal.]]></description>
-    <salary><![CDATA[QAR 8,000 - 15,000]]></salary>
-    <category><![CDATA[IT & Tech]]></category>
-  </job>
-  <job>
-    <title><![CDATA[QC Inspector (Civil)]]></title>
-    <date><![CDATA[Tue, 22 Dec 2026 00:00:00 GMT]]></date>
-    <referencenumber><![CDATA[swan-934b27b9]]></referencenumber>
-    <url><![CDATA[https://swanglobal.careers-page.com/jobs/934b27b9-4808-4475-bacf-c6ce3a685207/apply]]></url>
-    <company><![CDATA[Swan Global]]></company>
-    <city><![CDATA[Doha]]></city>
-    <country><![CDATA[QA]]></country>
-    <description><![CDATA[Swan Global is seeking a qualified QC Inspector (Civil) to join client operations in Doha, Qatar. Apply directly via Swan Global Careers Portal.]]></description>
-    <salary><![CDATA[QAR 8,000 - 15,000]]></salary>
-    <category><![CDATA[Engineering]]></category>
-  </job>
-  <job>
-    <title><![CDATA[Cost Control Engineer]]></title>
-    <date><![CDATA[Tue, 22 Dec 2026 00:00:00 GMT]]></date>
-    <referencenumber><![CDATA[swan-0e3ccd48]]></referencenumber>
-    <url><![CDATA[https://swanglobal.careers-page.com/jobs/0e3ccd48-6ea6-4901-a146-a98ba6996821/apply]]></url>
-    <company><![CDATA[Swan Global]]></company>
-    <city><![CDATA[Doha]]></city>
-    <country><![CDATA[QA]]></country>
-    <description><![CDATA[Swan Global is seeking a qualified Cost Control Engineer to join client operations in Doha, Qatar. Apply directly via Swan Global Careers Portal.]]></description>
-    <salary><![CDATA[QAR 8,000 - 15,000]]></salary>
-    <category><![CDATA[Engineering]]></category>
-  </job>
-  <job>
-    <title><![CDATA[Mechanical Draftsman]]></title>
-    <date><![CDATA[Tue, 22 Dec 2026 00:00:00 GMT]]></date>
-    <referencenumber><![CDATA[swan-717dd88a]]></referencenumber>
-    <url><![CDATA[https://swanglobal.careers-page.com/jobs/717dd88a-59ea-428b-b5d7-56c5daf4bbda/apply]]></url>
-    <company><![CDATA[Swan Global]]></company>
-    <city><![CDATA[Lusail]]></city>
-    <country><![CDATA[QA]]></country>
-    <description><![CDATA[Swan Global is seeking a qualified Mechanical Draftsman to join client operations in Lusail, Qatar. Apply directly via Swan Global Careers Portal.]]></description>
     <salary><![CDATA[QAR 8,000 - 15,000]]></salary>
     <category><![CDATA[Engineering]]></category>
   </job>
