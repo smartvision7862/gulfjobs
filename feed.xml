@@ -2,7 +2,55 @@
 <source>
   <publisher>GullfJob Portal</publisher>
   <publisherurl>https://smartvision7862.github.io/gulfjobs/</publisherurl>
-  <lastBuildDate>Fri, 01 Jan 2027 14:45:58 GMT</lastBuildDate>
+  <lastBuildDate>Sat, 02 Jan 2027 13:20:55 GMT</lastBuildDate>
+  <job>
+    <title><![CDATA[Front Office Manager]]></title>
+    <date><![CDATA[Sat, 02 Jan 2027 00:00:00 GMT]]></date>
+    <referencenumber><![CDATA[pool-009-2027-01-02]]></referencenumber>
+    <url><![CDATA[https://smartvision7862.github.io/gulfjobs/#job-pool-009-2027-01-02]]></url>
+    <company><![CDATA[Waldorf Astoria Hotels]]></company>
+    <city><![CDATA[Dubai]]></city>
+    <country><![CDATA[AE]]></country>
+    <description><![CDATA[Waldorf Astoria Dubai Palm Jumeirah is seeking a Front Office Manager to oversee all front-of-house operations, ensuring bespoke service for our ultra-luxury guests.]]></description>
+    <salary><![CDATA[AED 18,000 - 24,000]]></salary>
+    <category><![CDATA[Hospitality]]></category>
+  </job>
+  <job>
+    <title><![CDATA[Executive Chef]]></title>
+    <date><![CDATA[Sat, 02 Jan 2027 00:00:00 GMT]]></date>
+    <referencenumber><![CDATA[pool-008-2027-01-02]]></referencenumber>
+    <url><![CDATA[https://smartvision7862.github.io/gulfjobs/#job-pool-008-2027-01-02]]></url>
+    <company><![CDATA[Rosewood Hotels & Resorts]]></company>
+    <city><![CDATA[Riyadh]]></city>
+    <country><![CDATA[SA]]></country>
+    <description><![CDATA[Rosewood Riyadh is seeking a talented Executive Chef to lead culinary operations across our fine dining, all-day dining, and banqueting outlets at this ultra-luxury property.]]></description>
+    <salary><![CDATA[SAR 28,000 - 38,000 + Benefits]]></salary>
+    <category><![CDATA[Hospitality]]></category>
+  </job>
+  <job>
+    <title><![CDATA[Radiographer – MRI & CT]]></title>
+    <date><![CDATA[Sat, 02 Jan 2027 00:00:00 GMT]]></date>
+    <referencenumber><![CDATA[pool-007-2027-01-02]]></referencenumber>
+    <url><![CDATA[https://smartvision7862.github.io/gulfjobs/#job-pool-007-2027-01-02]]></url>
+    <company><![CDATA[Aster DM Healthcare]]></company>
+    <city><![CDATA[Dubai]]></city>
+    <country><![CDATA[AE]]></country>
+    <description><![CDATA[Aster DM Healthcare is looking for a qualified Radiographer with experience in MRI and CT imaging to join our diagnostic imaging department in Dubai.]]></description>
+    <salary><![CDATA[AED 9,000 - 13,000]]></salary>
+    <category><![CDATA[Healthcare]]></category>
+  </job>
+  <job>
+    <title><![CDATA[Supervisor – Medical Beds & Hospital Furniture]]></title>
+    <date><![CDATA[Sat, 02 Jan 2027 00:00:00 GMT]]></date>
+    <referencenumber><![CDATA[swan-260883e6]]></referencenumber>
+    <url><![CDATA[https://swanglobal.careers-page.com/jobs/260883e6-4a3b-452e-8744-181ef79acd88/apply]]></url>
+    <company><![CDATA[Swan Global]]></company>
+    <city><![CDATA[Doha]]></city>
+    <country><![CDATA[QA]]></country>
+    <description><![CDATA[Swan Global is seeking a qualified Supervisor – Medical Beds & Hospital Furniture to join client operations in Doha, Qatar. Apply directly via Swan Global Careers Portal.]]></description>
+    <salary><![CDATA[QAR 8,000 - 15,000]]></salary>
+    <category><![CDATA[Engineering]]></category>
+  </job>
   <job>
     <title><![CDATA[Registered Nurse – ICU]]></title>
     <date><![CDATA[Fri, 01 Jan 2027 00:00:00 GMT]]></date>
@@ -434,41 +482,5 @@
     <description><![CDATA[Swan Global is seeking a qualified Cladding Technician to join client operations in Doha, Qatar. Apply directly via Swan Global Careers Portal.]]></description>
     <salary><![CDATA[QAR 8,000 - 15,000]]></salary>
     <category><![CDATA[Engineering]]></category>
-  </job>
-  <job>
-    <title><![CDATA[Cultural Advisor]]></title>
-    <date><![CDATA[Thu, 24 Dec 2026 00:00:00 GMT]]></date>
-    <referencenumber><![CDATA[swan-77515356]]></referencenumber>
-    <url><![CDATA[https://swanglobal.careers-page.com/jobs/77515356-9d1f-43c9-b11a-594dd7564afc/apply]]></url>
-    <company><![CDATA[Swan Global]]></company>
-    <city><![CDATA[Abadilah]]></city>
-    <country><![CDATA[AE]]></country>
-    <description><![CDATA[Swan Global is seeking a qualified Cultural Advisor to join client operations in Abadilah, United Arab Emirates. Apply directly via Swan Global Careers Portal.]]></description>
-    <salary><![CDATA[AED 10,000 - 18,000]]></salary>
-    <category><![CDATA[Engineering]]></category>
-  </job>
-  <job>
-    <title><![CDATA[Graphic Designer]]></title>
-    <date><![CDATA[Thu, 24 Dec 2026 00:00:00 GMT]]></date>
-    <referencenumber><![CDATA[swan-4b9aef8d]]></referencenumber>
-    <url><![CDATA[https://swanglobal.careers-page.com/jobs/4b9aef8d-4bf2-455e-bbc7-ff73db23233e/apply]]></url>
-    <company><![CDATA[Swan Global]]></company>
-    <city><![CDATA[Doha]]></city>
-    <country><![CDATA[QA]]></country>
-    <description><![CDATA[Swan Global is seeking a qualified Graphic Designer to join client operations in Doha, Qatar. Apply directly via Swan Global Careers Portal.]]></description>
-    <salary><![CDATA[QAR 8,000 - 15,000]]></salary>
-    <category><![CDATA[Engineering]]></category>
-  </job>
-  <job>
-    <title><![CDATA[Project Manager – Building Management & Control Systems (BMS/BEMS)]]></title>
-    <date><![CDATA[Thu, 24 Dec 2026 00:00:00 GMT]]></date>
-    <referencenumber><![CDATA[swan-d6c7dddc]]></referencenumber>
-    <url><![CDATA[https://swanglobal.careers-page.com/jobs/d6c7dddc-cfa0-41fb-96af-25bb219e6b4a/apply]]></url>
-    <company><![CDATA[Swan Global]]></company>
-    <city><![CDATA[Doha]]></city>
-    <country><![CDATA[QA]]></country>
-    <description><![CDATA[Swan Global is seeking a qualified Project Manager – Building Management & Control Systems (BMS/BEMS) to join client operations in Doha, Qatar. Apply directly via Swan Global Careers Portal.]]></description>
-    <salary><![CDATA[QAR 8,000 - 15,000]]></salary>
-    <category><![CDATA[IT & Tech]]></category>
   </job>
 </source>
